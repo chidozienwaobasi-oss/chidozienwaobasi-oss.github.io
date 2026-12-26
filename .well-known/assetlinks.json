@@ -1,0 +1,1 @@
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "io.github.chidozienwaobasi_oss.twa",        "sha256_cert_fingerprints": ["78:66:09:2A:1A:64:48:81:B2:32:A8:8C:EE:FD:60:45:09:EF:2C:E7:86:03:4D:68:39:8C:E1:EB:D0:4E:45:50"]      }    }]
